@@ -149,7 +149,7 @@
         "ts-morph": "^25.0.1",
         "tweakpane": "^4.0.4",
         "unplugin-macros": "github:BobochD-Brew/unplugin-macros.git#061321d26dd1474784793afcd161a35752017217",
-        "vite": "^5.4.1"
+        "vite": "^6.4.6"
     },
     "peerDependencies": {
         "three": "*"
@@ -158,5 +158,8 @@
         "three": {
             "optional": true
         }
+    },
+    "overrides": {
+        "vite": "$vite"
     }
 }
